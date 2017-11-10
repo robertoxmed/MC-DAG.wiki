@@ -1,1 +1,1 @@
-Welcome to the ls_mxc wiki!
+Welcome to the Mixed-Criticality DAG Framework and Generator wiki!
