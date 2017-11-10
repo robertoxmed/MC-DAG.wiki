@@ -1,3 +1,3 @@
 * _Directed Acyclic Graph Scheduling for Mixed-Criticality Systems_ - R. Medina, E. Borde and L. Pautet - presented at [Ada Europe 2017](https://www.auto.tuwien.ac.at/~blieb/AE2017/).
-* _Availability Enhancement and Analysis for Mixed-Criticality Systems on Multi-core _- R. Medina, E. Borde and L. Pautet - presented at [DATE 2018](https://www.date-conference.com/).
+* _Availability Enhancement and Analysis for Mixed-Criticality Systems on Multi-core_ - R. Medina, E. Borde and L. Pautet - presented at [DATE 2018](https://www.date-conference.com/).
 * _Multi-periodic DAG scheduling for Mixed-Criticality Systems_ - R. Medina, E. Borde and L. Pautet.
