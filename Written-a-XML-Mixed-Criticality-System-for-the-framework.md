@@ -76,8 +76,3 @@ Example of a Mixed-Criticality system with a (m-k) firm task.
         </mcdag>
 </mcsystem>
 ```
-
-
-
-Example of XML description for a N-criticality system.
-
